@@ -1,0 +1,11 @@
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES('Valeria Paz', '70796228752', 15000.0, '1985-05-28', 0);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES('Maria Olga', '62562520475', 8000.0, '1957-07-31', 1);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES('Celimary Rosa', '75719103074', 6250.0, '1960-09-24', 2);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES('Ludmila Carvalho', '56390046812', 22000.0, '1982-11-18', 1);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES('Ariane Ferreira', '87042613058', 11560.0, '1989-01-29', 0);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES('Alexandra Ruccini', '67458549106', 18850.0, '1985-01-29', 2);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES('Fernanda Gabateli', '13353214119', 8650.0, '1998-11-04', 2);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES('Jessica Gallagher', '53407718578', 3560.0, '1995-12-16', 2);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES('Lilian Pires', '10279566026', 5124.0, '1990-03-23', 1);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES('Dino da Silva Sauro', '64380798550', 3854.0, '1991-04-26', 3);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES('Fran da Silva Sauro', '48204369883', 5684.0, '1994-04-26', 3);
